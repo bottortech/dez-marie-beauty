@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dez Marie | Model • Actress • Beauty Brand Founder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── TOKENS ─── */
+    :root {
+      --gold:       #C9A87C;
+      --gold-dark:  #A8844A;
+      --gold-light: #E8D5B0;
+      --cream:      #FAF7F2;
+      --cream-mid:  #F2EDE4;
+      --teal:       #7BBFBA;
+      --teal-light: #C5E4E1;
+      --teal-dark:  #4E9E99;
+      --black:      #0F0F0F;
+      --dark:       #1A1A1A;
+      --mid:        #4A4A4A;
+      --light-text: #8A8A8A;
+      --white:      #FFFFFF;
+      --radius-sm:  6px;
+      --radius:     12px;
+      --radius-lg:  20px;
+      --shadow:     0 4px 30px rgba(0,0,0,0.08);
+      --shadow-lg:  0 12px 60px rgba(0,0,0,0.15);
+      --transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ─── RESET & BASE ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ─── TYPOGRAPHY ─── */
+    .serif { font-family: 'Playfair Display', serif; }
+    .italic { font-style: italic; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+    .section-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+    .section-sub {
+      font-size: 0.95rem;
+      color: var(--mid);
+      max-width: 540px;
+      line-height: 1.8;
+    }
+
+    /* ─── UTILITY ─── */
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 1.5rem; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+    .text-center { text-align: center; }
+    .text-center .section-sub { margin: 0 auto; }
+    .gold-line {
+      width: 48px; height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--teal));
+      margin-bottom: 1.5rem;
+    }
+    .text-center .gold-line { margin-left: auto; margin-right: auto; }
+
+    /* ─── ANIMATIONS ─── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up:nth-child(2) { transition-delay: 0.1s; }
+    .fade-up:nth-child(3) { transition-delay: 0.2s; }
+    .fade-up:nth-child(4) { transition-delay: 0.3s; }
+
+    /* ─── BUTTONS ─── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 2rem;
+      border-radius: 50px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(201,168,124,0.4);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(201,168,124,0.55);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.5);
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.12);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--dark);
+      border: 1.5px solid var(--dark);
+    }
+    .btn-outline-dark:hover {
+      background: var(--dark);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+    .btn-teal {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(123,191,186,0.4);
+    }
+    .btn-teal:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(123,191,186,0.55);
+    }
+
+    /* ════════════════════════════════════
+       NAV
+    ════════════════════════════════════ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+      padding: 1.25rem 0;
+      transition: var(--transition);
+    }
+    #navbar.scrolled {
+      background: rgba(15,15,15,0.96);
+      backdrop-filter: blur(20px);
+      padding: 0.9rem 0;
+      box-shadow: 0 2px 30px rgba(0,0,0,0.25);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .logo-mark {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--white);
+      letter-spacing: 0.06em;
+    }
+    .logo-sub {
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+    }
+    .nav-links a {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+      transition: var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 0;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px; height: 1.5px;
+      background: var(--white);
+      transition: var(--transition);
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--black);
+      z-index: 998;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--white);
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-close {
+      position: absolute;
+      top: 1.5rem; right: 1.5rem;
+      background: none; border: none;
+      color: var(--white);
+      font-size: 1.75rem;
+      cursor: pointer;
+    }
+
+    /* ════════════════════════════════════
+       HERO
+    ════════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      background: var(--black);
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 80% at 70% 50%, rgba(201,168,124,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 60% at 30% 80%, rgba(123,191,186,0.06) 0%, transparent 60%),
+        linear-gradient(135deg, #0f0f0f 0%, #1a1208 50%, #0f0f0f 100%);
+    }
+    .hero-grain {
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+      opacity: 0.4;
+    }
+    .hero-decor-line {
+      position: absolute;
+      top: 0; left: 50%;
+      width: 1px; height: 120px;
+      background: linear-gradient(180deg, transparent, var(--gold));
+      opacity: 0.4;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      width: 100%;
+    }
+    .hero-content { padding: 6rem 0 4rem; }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(201,168,124,0.3);
+      border-radius: 50px;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.75rem;
+    }
+    .hero-tag::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.4); }
+    }
+    .hero-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3.5rem, 7vw, 6rem);
+      font-weight: 700;
+      line-height: 1.0;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    .hero-name span {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      font-weight: 300;
+      font-style: italic;
+      color: rgba(255,255,255,0.65);
+      letter-spacing: 0.06em;
+      margin-bottom: 2.5rem;
+    }
+    .hero-divider {
+      width: 60px; height: 1px;
+      background: linear-gradient(90deg, var(--gold), var(--teal));
+      margin-bottom: 2.5rem;
+    }
+    .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 3.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .stat-item {}
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .stat-label {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-top: 4px;
+    }
+    .hero-visual {
+      position: relative;
+      height: 680px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .hero-img-frame {
+      position: relative;
+      width: 360px;
+      height: 580px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .hero-img-placeholder {
+      width: 100%; height: 100%;
+      background: linear-gradient(160deg, #2a1f0e 0%, #1a1208 40%, #0a2625 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 2.5rem;
+    }
+    .hero-img-icon {
+      width: 80px; height: 80px;
+      border-radius: 50%;
+      border: 2px solid rgba(201,168,124,0.3);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      opacity: 0.4;
+    }
+    .hero-img-label {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(201,168,124,0.5);
+    }
+    .hero-img-border {
+      position: absolute;
+      inset: -2px;
+      border-radius: calc(var(--radius-lg) + 2px);
+      border: 1px solid rgba(201,168,124,0.2);
+      pointer-events: none;
+    }
+    .hero-float-badge {
+      position: absolute;
+      bottom: 5rem; right: -1.5rem;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      min-width: 160px;
+    }
+    .badge-label {
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+    .badge-val {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--white);
+      font-weight: 600;
+    }
+    .hero-float-badge2 {
+      position: absolute;
+      top: 6rem; left: -2rem;
+      background: rgba(123,191,186,0.1);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(123,191,186,0.25);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.1rem;
+    }
+    .badge2-stars { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.1em; }
+    .badge2-text { font-size: 0.72rem; color: rgba(255,255,255,0.7); margin-top: 0.3rem; }
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .scroll-line {
+      width: 1px; height: 48px;
+      background: linear-gradient(180deg, var(--gold), transparent);
+      animation: scrollLine 2s ease-in-out infinite;
+    }
+    @keyframes scrollLine {
+      0%, 100% { opacity: 0.3; transform: scaleY(1); }
+      50% { opacity: 0.8; transform: scaleY(1.2); }
+    }
+    .scroll-text {
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ════════════════════════════════════
+       MARQUEE STRIP
+    ════════════════════════════════════ */
+    .marquee-strip {
+      background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+      padding: 0.8rem 0;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 3rem;
+      white-space: nowrap;
+      animation: marquee 22s linear infinite;
+    }
+    .marquee-track span {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.9);
+      flex-shrink: 0;
+    }
+    .marquee-track .dot {
+      color: rgba(255,255,255,0.4);
+      font-size: 0.5rem;
+    }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ════════════════════════════════════
+       ABOUT
+    ════════════════════════════════════ */
+    #about { padding: 7rem 0; background: var(--white); }
+    .about-img-wrap {
+      position: relative;
+    }
+    .about-img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: linear-gradient(160deg, #f5ece0 0%, #e8d8c0 50%, #c5e4e1 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .about-img svg { opacity: 0.2; }
+    .about-img-note {
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--mid);
+      opacity: 0.6;
+    }
+    .about-accent-box {
+      position: absolute;
+      bottom: -1.5rem; right: -1.5rem;
+      width: 120px; height: 120px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      box-shadow: var(--shadow-lg);
+    }
+    .accent-box-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .accent-box-label {
+      font-size: 0.58rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-top: 4px;
+      opacity: 0.85;
+      text-align: center;
+    }
+    .about-content { padding-left: 2rem; }
+    .about-bio {
+      font-size: 0.95rem;
+      color: var(--mid);
+      line-height: 1.9;
+      margin-bottom: 1.5rem;
+    }
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 2rem;
+    }
+    .about-tag {
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .tag-gold { background: var(--cream); border: 1px solid var(--gold-light); color: var(--gold-dark); }
+    .tag-teal { background: var(--teal-light); border: 1px solid var(--teal); color: var(--teal-dark); }
+    .about-achievements {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+    .achievement {
+      padding: 1.25rem;
+      background: var(--cream);
+      border-radius: var(--radius);
+      border-left: 3px solid var(--gold);
+    }
+    .achievement-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      line-height: 1;
+    }
+    .achievement-label {
+      font-size: 0.72rem;
+      color: var(--mid);
+      margin-top: 4px;
+    }
+
+    /* ════════════════════════════════════
+       PORTFOLIO
+    ════════════════════════════════════ */
+    #portfolio {
+      padding: 7rem 0;
+      background: var(--dark);
+    }
+    #portfolio .section-title { color: var(--white); }
+    #portfolio .section-label { color: var(--gold); }
+    #portfolio .section-sub { color: rgba(255,255,255,0.55); }
+    .portfolio-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .portfolio-filters {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      padding: 0.5rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: transparent;
+      color: rgba(255,255,255,0.5);
+      transition: var(--transition);
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--white);
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto;
+      gap: 1rem;
+    }
+    .portfolio-item {
+      border-radius: var(--radius);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+    .portfolio-item:nth-child(1) { grid-column: span 2; }
+    .portfolio-item:nth-child(5) { grid-column: span 2; }
+    .p-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.6s ease;
+    }
+    .portfolio-item:nth-child(1) .p-img,
+    .portfolio-item:nth-child(5) .p-img { aspect-ratio: 16/7; }
+    .portfolio-item:nth-child(2) .p-img,
+    .portfolio-item:nth-child(3) .p-img { aspect-ratio: 1; }
+    .p-img-bg {
+      width: 100%; height: 100%;
+      transition: transform 0.6s ease;
+    }
+    .p-img-bg-1 { background: linear-gradient(135deg, #2a1f0e, #3d2d12, #1a1208); }
+    .p-img-bg-2 { background: linear-gradient(135deg, #0a2625, #1a3f3d, #0f3330); }
+    .p-img-bg-3 { background: linear-gradient(135deg, #1f1a2a, #2d2040, #120e1a); }
+    .p-img-bg-4 { background: linear-gradient(135deg, #0f2118, #1a3525, #0a1f15); }
+    .p-img-bg-5 { background: linear-gradient(135deg, #2a0e1a, #3d1228, #1a0810); }
+    .p-img-bg-6 { background: linear-gradient(135deg, #1a1a0e, #2d2d12, #0f0f0a); }
+    .p-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);
+      display: flex;
+      align-items: flex-end;
+      padding: 1.5rem;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .portfolio-item:hover .p-overlay { opacity: 1; }
+    .portfolio-item:hover .p-img-bg { transform: scale(1.05); }
+    .p-overlay-content {}
+    .p-cat {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .p-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-top: 0.2rem;
+    }
+    .p-icon {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      opacity: 0.07;
+      pointer-events: none;
+    }
+    .portfolio-cta {
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    /* ════════════════════════════════════
+       BOOKING
+    ════════════════════════════════════ */
+    #booking { padding: 7rem 0; background: var(--cream); }
+    .booking-services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-bottom: 4rem;
+    }
+    .service-card {
+      padding: 2rem;
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid rgba(201,168,124,0.2);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .service-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+    .service-icon {
+      width: 48px; height: 48px;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+    }
+    .icon-gold { background: linear-gradient(135deg, var(--gold-light), var(--cream)); }
+    .icon-teal { background: linear-gradient(135deg, var(--teal-light), #e8f7f6); }
+    .service-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .service-desc { font-size: 0.85rem; color: var(--mid); line-height: 1.7; }
+    .booking-form-wrap {
+      background: var(--black);
+      border-radius: var(--radius-lg);
+      padding: 3.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .booking-form-wrap::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(201,168,124,0.06) 0%, transparent 70%);
+    }
+    .booking-form-wrap::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 250px; height: 250px;
+      background: radial-gradient(circle, rgba(123,191,186,0.06) 0%, transparent 70%);
+    }
+    .booking-form-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    .booking-form-sub {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 2.5rem;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+    .form-group { position: relative; }
+    .form-group.full { grid-column: span 2; }
+    .form-label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 0.5rem;
+    }
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      padding: 0.9rem 1.1rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-sm);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.88rem;
+      color: var(--white);
+      transition: var(--transition);
+      outline: none;
+    }
+    .form-input::placeholder,
+    .form-textarea::placeholder { color: rgba(255,255,255,0.25); }
+    .form-select option { background: var(--dark); }
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      border-color: var(--gold);
+      background: rgba(201,168,124,0.05);
+    }
+    .form-textarea { resize: vertical; min-height: 130px; }
+    .form-submit-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 1.75rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .form-note {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ════════════════════════════════════
+       SHOP
+    ════════════════════════════════════ */
+    #shop { padding: 7rem 0; background: var(--white); }
+    .shop-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 3.5rem;
+    }
+    .shop-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 1rem;
+      border-radius: 50px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--cream);
+      border: 1px solid var(--teal-light);
+      color: var(--teal-dark);
+    }
+    .shop-badge .badge-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .product-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--cream);
+      border: 1px solid rgba(201,168,124,0.15);
+      transition: var(--transition);
+      position: relative;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold-light);
+    }
+    .product-img {
+      width: 100%;
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .product-img-bg {
+      position: absolute;
+      inset: 0;
+      transition: transform 0.4s ease;
+    }
+    .product-card:hover .product-img-bg { transform: scale(1.06); }
+    .product-img-1 { background: linear-gradient(135deg, #f5e8d5, #e8d0b0, #d4b888); }
+    .product-img-2 { background: linear-gradient(135deg, #d5e8e7, #b0d5d3, #88c4c1); }
+    .product-img-3 { background: linear-gradient(135deg, #f5d5e8, #e8b0d0, #d488c1); }
+    .product-img-4 { background: linear-gradient(135deg, #d5dfe8, #b0c5d5, #88a8c4); }
+    .product-emoji {
+      position: relative;
+      z-index: 1;
+      font-size: 3.5rem;
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.1));
+    }
+    .product-badge-new {
+      position: absolute;
+      top: 0.75rem; left: 0.75rem;
+      z-index: 2;
+      padding: 0.2rem 0.6rem;
+      border-radius: 50px;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--white);
+    }
+    .product-badge-best {
+      position: absolute;
+      top: 0.75rem; left: 0.75rem;
+      z-index: 2;
+      padding: 0.2rem 0.6rem;
+      border-radius: 50px;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--teal-dark);
+      color: var(--white);
+    }
+    .product-body { padding: 1.25rem; }
+    .product-category {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 0.4rem;
+    }
+    .product-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      line-height: 1.3;
+    }
+    .product-desc { font-size: 0.78rem; color: var(--mid); line-height: 1.6; margin-bottom: 1rem; }
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .product-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    .product-price .from {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.65rem;
+      color: var(--light-text);
+      font-weight: 400;
+      display: block;
+      margin-bottom: 1px;
+    }
+    .product-add {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.2rem;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      box-shadow: 0 2px 12px rgba(201,168,124,0.4);
+    }
+    .product-add:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 18px rgba(201,168,124,0.6);
+    }
+    .product-stars {
+      font-size: 0.7rem;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.6rem;
+    }
+    .shop-cta { text-align: center; }
+
+    /* ════════════════════════════════════
+       BRAND STORY
+    ════════════════════════════════════ */
+    #brand-story {
+      padding: 8rem 0;
+      background: var(--black);
+      position: relative;
+      overflow: hidden;
+    }
+    .brand-story-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 80% at 20% 50%, rgba(201,168,124,0.05) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 70% at 80% 60%, rgba(123,191,186,0.04) 0%, transparent 60%);
+    }
+    .brand-story-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .brand-story-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--white);
+      line-height: 1.5;
+      margin-bottom: 2.5rem;
+    }
+    .brand-story-quote strong {
+      font-weight: 600;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-style: normal;
+    }
+    .brand-story-details {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      margin-top: 4rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .story-detail-icon { font-size: 1.6rem; margin-bottom: 0.5rem; }
+    .story-detail-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+    }
+    .story-detail-val {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--gold-light);
+      margin-top: 0.25rem;
+    }
+
+    /* ════════════════════════════════════
+       TESTIMONIALS
+    ════════════════════════════════════ */
+    #testimonials { padding: 7rem 0; background: var(--cream); }
+    .reviews-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .reviews-summary {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .reviews-score {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1;
+    }
+    .reviews-meta { }
+    .reviews-stars {
+      color: var(--gold);
+      font-size: 1.1rem;
+      letter-spacing: 0.08em;
+    }
+    .reviews-count {
+      font-size: 0.78rem;
+      color: var(--mid);
+      margin-top: 4px;
+    }
+    .reviews-orders {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1.1rem;
+      border-radius: 50px;
+      background: linear-gradient(135deg, var(--gold-light), var(--cream));
+      border: 1px solid var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+    }
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .review-card {
+      padding: 2rem;
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid rgba(201,168,124,0.12);
+      transition: var(--transition);
+    }
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold-light);
+    }
+    .review-stars { color: var(--gold); font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.8rem; }
+    .review-text { font-size: 0.88rem; color: var(--mid); line-height: 1.8; margin-bottom: 1.25rem; font-style: italic; }
+    .review-author { display: flex; align-items: center; gap: 0.75rem; }
+    .review-avatar {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--white);
+    }
+    .av-1 { background: linear-gradient(135deg, var(--gold), var(--gold-dark)); }
+    .av-2 { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); }
+    .av-3 { background: linear-gradient(135deg, #c98a8a, #a85a5a); }
+    .av-4 { background: linear-gradient(135deg, #8a98c9, #5a6aa8); }
+    .av-5 { background: linear-gradient(135deg, #c9b48a, #a8945a); }
+    .av-6 { background: linear-gradient(135deg, #8ac9b4, #5aa894); }
+    .review-name { font-size: 0.85rem; font-weight: 600; }
+    .review-date { font-size: 0.72rem; color: var(--light-text); }
+    .review-product {
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-size: 0.68rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+
+    /* ════════════════════════════════════
+       FOOTER
+    ════════════════════════════════════ */
+    #footer {
+      background: var(--black);
+      padding: 5rem 0 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    #footer::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.3;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 3rem;
+      margin-bottom: 4rem;
+    }
+    .footer-brand-desc {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.4);
+      line-height: 1.8;
+      margin-top: 1.25rem;
+      max-width: 280px;
+    }
+    .footer-social {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 1.75rem;
+    }
+    .social-btn {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.5);
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .social-btn:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+    .footer-col-title {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 0.7rem; }
+    .footer-links a {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.45);
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--white); }
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      margin-bottom: 0.85rem;
+    }
+    .contact-icon { font-size: 0.9rem; margin-top: 2px; }
+    .contact-text { font-size: 0.83rem; color: rgba(255,255,255,0.45); line-height: 1.5; }
+    .contact-text a { color: var(--gold-light); }
+    .contact-text a:hover { color: var(--gold); }
+    .footer-newsletter { margin-top: 0.5rem; }
+    .newsletter-input-row {
+      display: flex;
+      gap: 0;
+      margin-top: 0.75rem;
+    }
+    .newsletter-input {
+      flex: 1;
+      padding: 0.75rem 1rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-right: none;
+      border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.82rem;
+      color: var(--white);
+      outline: none;
+    }
+    .newsletter-input::placeholder { color: rgba(255,255,255,0.2); }
+    .newsletter-input:focus { border-color: var(--gold); }
+    .newsletter-btn {
+      padding: 0.75rem 1.1rem;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      color: var(--white);
+      cursor: pointer;
+      font-size: 0.8rem;
+      transition: var(--transition);
+    }
+    .newsletter-btn:hover { opacity: 0.9; }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-copy {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.25);
+    }
+    .footer-bottom-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .footer-bottom-links a {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.25);
+      transition: color 0.2s;
+    }
+    .footer-bottom-links a:hover { color: var(--gold); }
+
+    /* ─── SECTION PADDING UTILS ─── */
+    section { padding: 6rem 0; }
+
+    /* ════════════════════════════════════
+       RESPONSIVE
+    ════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .brand-story-details { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .grid-2 { grid-template-columns: 1fr; gap: 3rem; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .hero-content { padding: 8rem 0 4rem; }
+      .portfolio-grid { grid-template-columns: 1fr 1fr; }
+      .portfolio-item:nth-child(1),
+      .portfolio-item:nth-child(5) { grid-column: span 2; }
+      .booking-services { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+      .booking-form-wrap { padding: 2rem; }
+      .review-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .about-content { padding-left: 0; }
+      .about-accent-box { right: 1rem; bottom: -1rem; }
+      .portfolio-header { flex-direction: column; align-items: flex-start; }
+      .reviews-header { flex-direction: column; align-items: flex-start; }
+      .brand-story-details { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .portfolio-grid { grid-template-columns: 1fr; }
+      .portfolio-item:nth-child(1),
+      .portfolio-item:nth-child(5) { grid-column: span 1; }
+      .product-grid { grid-template-columns: 1fr; }
+      .about-achievements { grid-template-columns: 1fr; }
+      .hero-stats { gap: 1.5rem; }
+      .hero-btns { flex-direction: column; }
+      .hero-btns .btn { width: 100%; justify-content: center; }
+      .brand-story-details { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════ NAV ══════════════ -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">
+          <div class="logo-mark">DM</div>
+          <div class="logo-text">
+            <span class="logo-name">Dez Marie</span>
+            <span class="logo-sub">Dez Beauty</span>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#booking">Book Dez</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-gold" style="font-size:0.72rem; padding:0.7rem 1.6rem;">Book Now</a>
+        <div class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#portfolio" class="mobile-link">Portfolio</a>
+    <a href="#shop" class="mobile-link">Shop</a>
+    <a href="#booking" class="mobile-link">Book Dez</a>
+  </div>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-decor-line"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-tag">Available for Bookings</div>
+          <h1 class="hero-name">
+            Dez<br />
+            <span>Marie.</span>
+          </h1>
+          <p class="hero-subtitle">Published Model &nbsp;•&nbsp; Actress &nbsp;•&nbsp; Beauty Brand Founder</p>
+          <div class="hero-divider"></div>
+          <div class="hero-btns">
+            <a href="#booking" class="btn btn-gold">
+              <span>✦</span> Book Dez
+            </a>
+            <a href="#shop" class="btn btn-outline">
+              Shop Dez Beauty
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">1,700+</div>
+              <div class="stat-label">Orders Shipped</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">50+</div>
+              <div class="stat-label">Publications</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Vegan &amp; Clean</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-img-frame">
+            <div class="hero-img-placeholder">
+              <div class="hero-img-icon">✦</div>
+              <span class="hero-img-label">Hero Image Placeholder</span>
+            </div>
+            <div class="hero-img-border"></div>
+          </div>
+          <div class="hero-float-badge">
+            <div class="badge-label">Latest Feature</div>
+            <div class="badge-val">Beauty Magazine</div>
+          </div>
+          <div class="hero-float-badge2">
+            <div class="badge2-stars">★★★★★</div>
+            <div class="badge2-text">5.0 · 200+ Reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <div class="scroll-text">Scroll</div>
+    </div>
+  </section>
+
+  <!-- ══════════════ MARQUEE ══════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Published Model</span><span class="dot">◆</span>
+      <span>Actress</span><span class="dot">◆</span>
+      <span>Brand Founder</span><span class="dot">◆</span>
+      <span>Skincare</span><span class="dot">◆</span>
+      <span>Hair Care</span><span class="dot">◆</span>
+      <span>Body Care</span><span class="dot">◆</span>
+      <span>Handmade</span><span class="dot">◆</span>
+      <span>Vegan</span><span class="dot">◆</span>
+      <span>Cruelty-Free</span><span class="dot">◆</span>
+      <span>Paraben-Free</span><span class="dot">◆</span>
+      <span>1,700+ Orders</span><span class="dot">◆</span>
+      <!-- duplicate for seamless loop -->
+      <span>Published Model</span><span class="dot">◆</span>
+      <span>Actress</span><span class="dot">◆</span>
+      <span>Brand Founder</span><span class="dot">◆</span>
+      <span>Skincare</span><span class="dot">◆</span>
+      <span>Hair Care</span><span class="dot">◆</span>
+      <span>Body Care</span><span class="dot">◆</span>
+      <span>Handmade</span><span class="dot">◆</span>
+      <span>Vegan</span><span class="dot">◆</span>
+      <span>Cruelty-Free</span><span class="dot">◆</span>
+      <span>Paraben-Free</span><span class="dot">◆</span>
+      <span>1,700+ Orders</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="grid-2">
+        <div class="about-img-wrap fade-up">
+          <div class="about-img">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="28" r="16" stroke="#C9A87C" stroke-width="1.5"/>
+              <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" stroke="#C9A87C" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="about-img-note">Photo Placeholder</span>
+          </div>
+          <div class="about-accent-box">
+            <div class="accent-box-num">8+</div>
+            <div class="accent-box-label">Yrs in Industry</div>
+          </div>
+        </div>
+        <div class="about-content fade-up">
+          <span class="section-label">About Dez</span>
+          <div class="gold-line"></div>
+          <h2 class="section-title">Model. Actress.<br /><em>Beauty Visionary.</em></h2>
+          <p class="about-bio">
+            Dez Marie is a published model, actress, and the creative force behind Dez Beauty — a luxury handmade beauty brand rooted in self-love and clean ingredients. With over 8 years in the industry, she has graced the pages of leading publications, appeared in national commercials, and hosted high-profile brand events.
+          </p>
+          <p class="about-bio">
+            Her passion for authentic beauty led her to build Dez Beauty from the ground up — formulating every product to be vegan, cruelty-free, and paraben-free. The brand has shipped over 1,700 orders and continues to grow with a loyal community of women who believe in looking and feeling their best, naturally.
+          </p>
+          <div class="about-tags">
+            <span class="about-tag tag-gold">Published Model</span>
+            <span class="about-tag tag-gold">Actress</span>
+            <span class="about-tag tag-gold">Commercial Work</span>
+            <span class="about-tag tag-teal">Brand Events</span>
+            <span class="about-tag tag-teal">Beauty Founder</span>
+            <span class="about-tag tag-teal">Brand Partnerships</span>
+          </div>
+          <div class="about-achievements">
+            <div class="achievement">
+              <div class="achievement-num">50+</div>
+              <div class="achievement-label">Publications & Features</div>
+            </div>
+            <div class="achievement">
+              <div class="achievement-num">1,700+</div>
+              <div class="achievement-label">Beauty Orders Shipped</div>
+            </div>
+            <div class="achievement">
+              <div class="achievement-num">National</div>
+              <div class="achievement-label">Commercial Credits</div>
+            </div>
+            <div class="achievement">
+              <div class="achievement-num">100%</div>
+              <div class="achievement-label">Clean Ingredients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PORTFOLIO ══════════════ -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="portfolio-header">
+        <div>
+          <span class="section-label">Work &amp; Portfolio</span>
+          <div class="gold-line"></div>
+          <h2 class="section-title" style="color:var(--white);">Editorial &amp; <em>Campaign</em> Work</h2>
+        </div>
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="modeling">Modeling</button>
+          <button class="filter-btn" data-filter="commercial">Commercials</button>
+          <button class="filter-btn" data-filter="events">Events</button>
+          <button class="filter-btn" data-filter="brand">Brand Work</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-item fade-up" data-cat="modeling">
+          <div class="p-img">
+            <div class="p-img-bg p-img-bg-1"></div>
+            <div class="p-icon">✦</div>
+            <div class="p-overlay">
+              <div class="p-overlay-content">
+                <div class="p-cat">Modeling</div>
+                <div class="p-title">Editorial Feature — Vogue Beauty</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-up" data-cat="commercial">
+          <div class="p-img">
+            <div class="p-img-bg p-img-bg-2"></div>
+            <div class="p-icon">🎬</div>
+            <div class="p-overlay">
+              <div class="p-overlay-content">
+                <div class="p-cat">Commercial</div>
+                <div class="p-title">National Beauty Campaign</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-up" data-cat="brand">
+          <div class="p-img">
+            <div class="p-img-bg p-img-bg-3"></div>
+            <div class="p-icon">💄</div>
+            <div class="p-overlay">
+              <div class="p-overlay-content">
+                <div class="p-cat">Brand Work</div>
+                <div class="p-title">Dez Beauty Campaign Shoot</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-up" data-cat="events">
+          <div class="p-img">
+            <div class="p-img-bg p-img-bg-4"></div>
+            <div class="p-icon">🌟</div>
+            <div class="p-overlay">
+              <div class="p-overlay-content">
+                <div class="p-cat">Events</div>
+                <div class="p-title">Brand Event Hosting, Atlanta</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-up" data-cat="modeling">
+          <div class="p-img">
+            <div class="p-img-bg p-img-bg-5"></div>
+            <div class="p-icon">✦</div>
+            <div class="p-overlay">
+              <div class="p-overlay-content">
+                <div class="p-cat">Modeling</div>
+                <div class="p-title">Luxury Runway &amp; Lookbook Series</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item fade-up" data-cat="commercial">
+          <div class="p-img">
+            <div class="p-img-bg p-img-bg-6"></div>
+            <div class="p-icon">📸</div>
+            <div class="p-overlay">
+              <div class="p-overlay-content">
+                <div class="p-cat">Commercial</div>
+                <div class="p-title">Skincare Brand Partnership</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-cta" style="margin-top:3rem;">
+        <a href="#booking" class="btn btn-gold">Inquire About Collaboration</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ BOOKING ══════════════ -->
+  <section id="booking">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:3.5rem;">
+        <span class="section-label">Work With Dez</span>
+        <div class="gold-line"></div>
+        <h2 class="section-title">Book <em>Dez Marie</em></h2>
+        <p class="section-sub">Available for photoshoots, commercials, brand partnerships, hosting, and more. Let's create something extraordinary together.</p>
+      </div>
+
+      <div class="booking-services">
+        <div class="service-card fade-up">
+          <div class="service-icon icon-gold">📸</div>
+          <div class="service-name">Photoshoots</div>
+          <p class="service-desc">Editorial, fashion, beauty, and lifestyle shoots. Studio or on-location available. Experienced with print, digital, and social media campaigns.</p>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon icon-teal">🎬</div>
+          <div class="service-name">Commercials &amp; Film</div>
+          <p class="service-desc">National and regional commercial work. Television, digital advertising, short films, and brand video content.</p>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon icon-gold">🌟</div>
+          <div class="service-name">Hosting &amp; Events</div>
+          <p class="service-desc">Brand activations, launch events, MC work, red carpets, and influencer appearances. Professional, polished, and on-brand.</p>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon icon-teal">🤝</div>
+          <div class="service-name">Brand Partnerships</div>
+          <p class="service-desc">Long-term ambassadorships, sponsored content, social media collaborations, and product development partnerships.</p>
+        </div>
+      </div>
+
+      <div class="booking-form-wrap fade-up">
+        <div class="booking-form-title">Send a Booking Inquiry</div>
+        <div class="booking-form-sub">Fill out the form below and we'll be in touch within 48 hours.</div>
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">First Name</label>
+              <input class="form-input" type="text" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name</label>
+              <input class="form-input" type="text" placeholder="Your last name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input class="form-input" type="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Company / Brand</label>
+              <input class="form-input" type="text" placeholder="Optional" />
+            </div>
+            <div class="form-group full">
+              <label class="form-label">Project Type</label>
+              <select class="form-select" required>
+                <option value="" disabled selected>Select a project type</option>
+                <option>Editorial Photoshoot</option>
+                <option>Commercial / Film</option>
+                <option>Brand Partnership</option>
+                <option>Event Hosting</option>
+                <option>Social Media Content</option>
+                <option>Beauty / Product Campaign</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label class="form-label">Tell Us About Your Project</label>
+              <textarea class="form-textarea" placeholder="Describe your vision, timeline, budget range, and any other details…" required></textarea>
+            </div>
+          </div>
+          <div class="form-submit-row">
+            <span class="form-note">✦ All inquiries are reviewed personally by Dez.</span>
+            <button type="submit" class="btn btn-gold">Submit Inquiry →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SHOP ══════════════ -->
+  <section id="shop">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:1.5rem;">
+        <span class="section-label">Dez Beauty</span>
+        <div class="gold-line"></div>
+        <h2 class="section-title">Clean Beauty,<br /><em>Handmade with Love</em></h2>
+        <p class="section-sub">Every product is formulated with organic ingredients and handcrafted in small batches — because you deserve beauty that actually cares.</p>
+      </div>
+
+      <div class="shop-badges" style="justify-content:center; margin-top:2rem;">
+        <span class="shop-badge"><span class="badge-dot"></span>Vegan</span>
+        <span class="shop-badge"><span class="badge-dot"></span>Cruelty-Free</span>
+        <span class="shop-badge"><span class="badge-dot"></span>Paraben-Free</span>
+        <span class="shop-badge"><span class="badge-dot"></span>Handmade</span>
+        <span class="shop-badge"><span class="badge-dot"></span>Organic Ingredients</span>
+        <span class="shop-badge"><span class="badge-dot"></span>Small Batch</span>
+      </div>
+
+      <div class="product-grid" style="margin-top:3rem;">
+        <!-- Product 1 -->
+        <div class="product-card fade-up">
+          <span class="product-badge-best">Best Seller</span>
+          <div class="product-img">
+            <div class="product-img-bg product-img-1"></div>
+            <span class="product-emoji">✨</span>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Skincare</div>
+            <div class="product-stars">★★★★★</div>
+            <div class="product-name">Glow Radiance<br />Serum</div>
+            <div class="product-desc">Brightening vitamin C serum with rosehip oil for luminous, even-toned skin.</div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="from">From</span>$38
+              </div>
+              <button class="product-add" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card fade-up">
+          <div class="product-img">
+            <div class="product-img-bg product-img-2"></div>
+            <span class="product-emoji">🌿</span>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Hair Care</div>
+            <div class="product-stars">★★★★★</div>
+            <div class="product-name">Moisture Silk<br />Hair Butter</div>
+            <div class="product-desc">Deep conditioning blend of shea butter, argan oil, and aloe for defined, frizz-free curls.</div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="from">From</span>$29
+              </div>
+              <button class="product-add" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card fade-up">
+          <span class="product-badge-new">New</span>
+          <div class="product-img">
+            <div class="product-img-bg product-img-3"></div>
+            <span class="product-emoji">🌹</span>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Body Care</div>
+            <div class="product-stars">★★★★★</div>
+            <div class="product-name">Luxe Body<br />Whip Scrub</div>
+            <div class="product-desc">Exfoliating brown sugar scrub infused with rose oil and coconut. Silky skin, guaranteed.</div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="from">From</span>$24
+              </div>
+              <button class="product-add" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card fade-up">
+          <div class="product-img">
+            <div class="product-img-bg product-img-4"></div>
+            <span class="product-emoji">💋</span>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Lip Care</div>
+            <div class="product-stars">★★★★★</div>
+            <div class="product-name">Tinted Honey<br />Lip Butter</div>
+            <div class="product-desc">Nourishing sheer-tinted lip butter with beeswax, vitamin E, and a kiss of color.</div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="from">From</span>$16
+              </div>
+              <button class="product-add" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="shop-cta">
+        <a href="#" class="btn btn-teal">Shop All Dez Beauty Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ BRAND STORY ══════════════ -->
+  <section id="brand-story">
+    <div class="brand-story-bg"></div>
+    <div class="container">
+      <div class="brand-story-inner fade-up">
+        <span class="section-label" style="text-align:center; display:block; margin-bottom:1rem;">Our Mission</span>
+        <div class="gold-line" style="margin:0 auto 2rem;"></div>
+        <blockquote class="brand-story-quote">
+          "Built to spread self-love through <strong>organic beauty</strong> products — because every woman deserves to feel <strong>radiant</strong> in her own skin."
+        </blockquote>
+        <p style="font-size:0.9rem; color:rgba(255,255,255,0.45); max-width:560px; margin:0 auto; line-height:1.9;">
+          Dez Beauty was born from a simple belief: that beauty should be honest, clean, and empowering. Every formula is developed with intention, every product handcrafted with care — because what you put on your body matters as much as what you put in it.
+        </p>
+
+        <div class="brand-story-details">
+          <div class="fade-up">
+            <div class="story-detail-icon">🌱</div>
+            <div class="story-detail-label">Ingredients</div>
+            <div class="story-detail-val">100% Organic</div>
+          </div>
+          <div class="fade-up">
+            <div class="story-detail-icon">🐇</div>
+            <div class="story-detail-label">Testing</div>
+            <div class="story-detail-val">Cruelty-Free</div>
+          </div>
+          <div class="fade-up">
+            <div class="story-detail-icon">🌿</div>
+            <div class="story-detail-label">Formula</div>
+            <div class="story-detail-val">Vegan &amp; Clean</div>
+          </div>
+          <div class="fade-up">
+            <div class="story-detail-icon">🤍</div>
+            <div class="story-detail-label">Made with</div>
+            <div class="story-detail-val">Love &amp; Purpose</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ TESTIMONIALS ══════════════ -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="reviews-header">
+        <div>
+          <span class="section-label">Customer Love</span>
+          <div class="gold-line"></div>
+          <h2 class="section-title">What They're<br /><em>Saying</em></h2>
+        </div>
+        <div>
+          <div class="reviews-summary">
+            <div class="reviews-score">4.9</div>
+            <div class="reviews-meta">
+              <div class="reviews-stars">★★★★★</div>
+              <div class="reviews-count">Based on 200+ verified reviews</div>
+              <span class="reviews-orders" style="margin-top:0.75rem; display:inline-flex;">🚚 1,700+ Orders Shipped</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-grid">
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Glow Radiance Serum has completely transformed my skin. I've been using it for 6 weeks and the difference is unreal. My skin is brighter, smoother, and everyone keeps asking what I'm using."</p>
+          <div class="review-author">
+            <div class="review-avatar av-1">JW</div>
+            <div>
+              <div class="review-name">Jordan W.</div>
+              <div class="review-date">Verified Buyer · April 2025</div>
+              <span class="review-product">Glow Radiance Serum</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I have 4c hair and finding products that actually WORK is a journey. The Moisture Silk Hair Butter is everything. My curls have never looked this defined and hydrated. I'm obsessed."</p>
+          <div class="review-author">
+            <div class="review-avatar av-2">MT</div>
+            <div>
+              <div class="review-name">Maya T.</div>
+              <div class="review-date">Verified Buyer · March 2025</div>
+              <span class="review-product">Moisture Silk Hair Butter</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Dez is an absolute dream to work with on set. Professional, on time, brings her own incredible energy to every shot. Will 100% be booking her again for our spring campaign."</p>
+          <div class="review-author">
+            <div class="review-avatar av-3">RC</div>
+            <div>
+              <div class="review-name">Renée C.</div>
+              <div class="review-date">Creative Director · Feb 2025</div>
+              <span class="review-product">Booking Client</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Luxe Body Whip Scrub smells like heaven and leaves my skin so incredibly soft. I bought it as a gift and ended up ordering two more for myself. The packaging is gorgeous too!"</p>
+          <div class="review-author">
+            <div class="review-avatar av-4">SB</div>
+            <div>
+              <div class="review-name">Simone B.</div>
+              <div class="review-date">Verified Buyer · May 2025</div>
+              <span class="review-product">Luxe Body Whip Scrub</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"As someone with sensitive skin who's tried everything, Dez Beauty is the only brand that hasn't broken me out. The ingredients are clean, the products work, and they actually last. A loyal customer forever."</p>
+          <div class="review-author">
+            <div class="review-avatar av-5">AK</div>
+            <div>
+              <div class="review-name">Aaliyah K.</div>
+              <div class="review-date">Verified Buyer · January 2025</div>
+              <span class="review-product">Full Skincare Bundle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Worked with Dez for our brand launch event and she was phenomenal. The crowd loved her presence and energy. She understood the brand instantly and delivered beyond what we asked for."</p>
+          <div class="review-author">
+            <div class="review-avatar av-6">NF</div>
+            <div>
+              <div class="review-name">Nia F.</div>
+              <div class="review-date">Brand Manager · Dec 2024</div>
+              <span class="review-product">Event Hosting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div>
+          <a href="#hero" class="nav-logo" style="display:inline-flex;">
+            <div class="logo-mark">DM</div>
+            <div class="logo-text">
+              <span class="logo-name">Dez Marie</span>
+              <span class="logo-sub">Dez Beauty</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">Published model, actress, and founder of Dez Beauty — where clean ingredients meet self-love. Based in Atlanta, GA.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="TikTok">
+              <svg width="14" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.53V6.77a4.85 4.85 0 01-1.02-.08z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg width="18" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg width="10" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="#about">About Dez</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#booking">Book Dez</a></li>
+            <li><a href="#shop">Shop Beauty</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Dez Beauty</div>
+          <ul class="footer-links">
+            <li><a href="#">Skincare</a></li>
+            <li><a href="#">Hair Care</a></li>
+            <li><a href="#">Body Care</a></li>
+            <li><a href="#">Lip Care</a></li>
+            <li><a href="#">Gift Sets</a></li>
+            <li><a href="#">About the Brand</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Stay Connected</div>
+          <div class="footer-contact-item">
+            <span class="contact-icon">✉</span>
+            <div class="contact-text">
+              <a href="mailto:bookings@dezmarie.com">bookings@dezmarie.com</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon">📍</span>
+            <div class="contact-text">Atlanta, Georgia &amp; Available Worldwide</div>
+          </div>
+          <div class="footer-newsletter">
+            <div class="footer-col-title" style="margin-top:1.5rem;">Get Exclusive Offers</div>
+            <div style="font-size:0.78rem; color:rgba(255,255,255,0.35); margin-bottom:0.5rem;">Join the Dez Beauty community.</div>
+            <div class="newsletter-input-row">
+              <input class="newsletter-input" type="email" placeholder="Your email" />
+              <button class="newsletter-btn" type="button">→</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2025 Dez Marie · Dez Beauty. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+          <a href="#">Shipping &amp; Returns</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ─── NAV SCROLL ───
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ─── MOBILE MENU ───
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileClose = document.getElementById('mobileClose');
+
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+    mobileClose.addEventListener('click', closeMobile);
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', closeMobile);
+    });
+    function closeMobile() {
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // ─── SCROLL ANIMATIONS ───
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(el => {
+        if (el.isIntersecting) {
+          el.target.classList.add('visible');
+          observer.unobserve(el.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // ─── PORTFOLIO FILTER ───
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        portfolioItems.forEach(item => {
+          const match = filter === 'all' || item.dataset.cat === filter;
+          item.style.opacity = match ? '1' : '0.25';
+          item.style.transform = match ? 'scale(1)' : 'scale(0.97)';
+          item.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+        });
+      });
+    });
+
+    // ─── FORM SUBMISSION ───
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('[type="submit"]');
+      const orig = btn.innerHTML;
+      btn.innerHTML = '✓ Inquiry Sent!';
+      btn.style.background = 'linear-gradient(135deg, #4E9E99, #7BBFBA)';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = orig;
+        btn.style.background = '';
+        btn.disabled = false;
+        e.target.reset();
+      }, 3500);
+    }
+
+    // ─── CART BUTTON FEEDBACK ───
+    document.querySelectorAll('.product-add').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const orig = this.textContent;
+        this.textContent = '✓';
+        this.style.background = 'linear-gradient(135deg, #4E9E99, #7BBFBA)';
+        setTimeout(() => {
+          this.textContent = orig;
+          this.style.background = '';
+        }, 1500);
+      });
+    });
+
+    // ─── SMOOTH SCROLL POLYFILL FOR OLDER iOS ───
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
